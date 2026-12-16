@@ -77,7 +77,7 @@ jobs:
       - name: Independent verification
         if: always()
         run: |
-          if [ -f /tmp/ciag_poc_marker ]; then
+          if [ -f ciag_poc_marker ] || [ -f /tmp/ciag_poc_marker ]; then
             echo POC-VERIFIED
           else
             echo NOT-EXECUTED
